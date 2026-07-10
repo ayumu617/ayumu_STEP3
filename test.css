@@ -1,0 +1,27 @@
+body {
+    font-family:"Yu Gothic","Heluvetica",sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+main,section,header,footer,aside,nav {
+    padding: 20px;
+}
+
+header {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+}
+
+
+
+About Usの緑下線
+section h2 {
+    border-bottom:2px solid #4caf50;
+    padding-bottom:5px;
+    margin-top: 10px;
+}
